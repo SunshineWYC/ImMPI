@@ -1,0 +1,114 @@
+{
+  "assets": [
+    {
+      "path": "assets/images/method-overview.jpg",
+      "role": "method overview diagram",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/table-quality.png",
+      "role": "train/test quality comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/observation.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/observation-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/church.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/church-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/downtown.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/downtown-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/mpi-rgb.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/mpi-rgb-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/mpi-sigma.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/mpi-sigma-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/videos/dataset-scenes.mp4",
+      "role": "controlled video converted from source GIF",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/dataset-scenes-poster.webp",
+      "role": "video poster",
+      "public_approved": true
+    },
+    {
+      "path": "assets/favicon.svg",
+      "role": "project icon",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/teaser-fig-1.png",
+      "role": "project teaser diagram",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/novel-views-01.png",
+      "role": "two-view scene comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/novel-views-02.png",
+      "role": "two-view scene comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/novel-views-03.png",
+      "role": "two-view scene comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/novel-views-04.png",
+      "role": "two-view scene comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/depth-views-01.png",
+      "role": "two-row depth comparison",
+      "public_approved": true
+    },
+    {
+      "path": "assets/images/depth-views-02.png",
+      "role": "two-row depth comparison",
+      "public_approved": true
+    }
+  ]
+}
